@@ -669,27 +669,27 @@ function revealOnScroll() {
 }
 
 // Magnetic Button Effect
-function initMagneticButtons() {
-  const magneticButtons = document.querySelectorAll(
-    ".btn-download-cv, .btn-send"
-  );
+// function initMagneticButtons() {
+//   const magneticButtons = document.querySelectorAll(
+//     ".btn-download-cv"
+//   );
 
-  magneticButtons.forEach((button) => {
-    button.addEventListener("mousemove", function (e) {
-      const rect = button.getBoundingClientRect();
-      const x = e.clientX - rect.left - rect.width / 2;
-      const y = e.clientY - rect.top - rect.height / 2;
+//   magneticButtons.forEach((button) => {
+//     button.addEventListener("mousemove", function (e) {
+//       const rect = button.getBoundingClientRect();
+//       const x = e.clientX - rect.left - rect.width / 2;
+//       const y = e.clientY - rect.top - rect.height / 2;
 
-      button.style.transform = `translate(${x * 0.3}px, ${
-        y * 0.3
-      }px) scale(1.05)`;
-    });
+//       button.style.transform = `translate(${x * 0.3}px, ${
+//         y * 0.3
+//       }px) scale(1.05)`;
+//     });
 
-    button.addEventListener("mouseleave", function () {
-      button.style.transform = "translate(0px, 0px) scale(1)";
-    });
-  });
-}
+//     button.addEventListener("mouseleave", function () {
+//       button.style.transform = "translate(0px, 0px) scale(1)";
+//     });
+//   });
+// }
 
 // Parallax Effect on Scroll
 function parallaxScroll() {
