@@ -1,693 +1,359 @@
-<!DOCTYPE html>
-<html lang="en" style="background-color: #12212b">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Preload critical resources -->
+    <meta
+      name="description"
+      content="Le Cong Hung - Front-end Developer portfolio. Recruiter-friendly snapshot, featured projects, impact, skills, and contact."
+    />
+    <meta property="og:title" content="Le Cong Hung | Front-end Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio with project impact, technical strengths, and quick recruiter summary."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./images/about-me/avata.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
     <link rel="preload" href="style.css" as="style" />
     <link rel="preload" href="script.js" as="script" />
     <link rel="preload" href="./images/about-me/avata.jpg" as="image" />
-    <!-- Load CSS and JS -->
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
     <link rel="icon" href="icons/icon.ico" type="image/x-icon" />
     <title>Le Cong Hung | Front-end Developer</title>
   </head>
-  <body style="background-color: #12212b; margin: 0; padding: 0">
-    <div class="container" id="container">
-      <!-- Header Section -->
-      <header class="header">
-        <a href="#home" class="logo">HungCL.</a>
-        <nav class="navbar">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="shell header-shell">
+        <a href="#hero" class="brand">HungCL.</a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <i class="bx bx-menu"></i>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+          <a href="#recruiter" data-i18n="nav.recruiter">Recruiter Snapshot</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#experience" data-i18n="nav.experience">Experience</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
         </nav>
-      </header>
-      <!-- Home Section -->
-      <section class="home" id="home">
-        <div class="home-content">
-          <h1>
-            <span class="static-text">Hi, </span
-            ><span class="typing-text">I'm Le Cong Hung</span>
-          </h1>
-          <h3>Front-end Developer</h3>
-          <p>
-            I’m a third-year Information Technology student on the path to
-            becoming a professional Front-End Developer. <br />I enjoy building
-            intuitive and user-friendly web interfaces and constantly strive to
-            enhance user experiences. I'm continuously improving my skills in
-            design, development, and teamwork to be ready for real-world
-            environments.<br />
-            Feel free to contact me if you have any questions or collaboration
-            opportunities.
-          </p>
-          <div class="social-media">
-            <a href="https://www.facebook.com/HCL2k4/" target="_blank"
-              ><i class="bx bxl-facebook"></i
-            ></a>
-            <a href="https://www.instagram.com/hcl2k4/" target="_blank"
-              ><i class="bx bxl-instagram"></i
-            ></a>
-            <a href="https://www.tiktok.com/@z1h0on" target="_blank"
-              ><i class="bx bxl-tiktok"></i>
-            </a>
-            <a href="https://zalo.me/0945396133" target="_blank"
-              ><i class="bx bxs-phone"></i
-            ></a>
-            <a href="https://github.com/hugn2k4" target="_blank"
-              ><i class="bx bxl-github"></i
-            ></a>
-          </div>
-          <a
-            href="./assets/CV_Software_Engineer_Intern_Le_Cong_Hung.pdf"
-            download
-            class="btn-download-cv"
-            >Download CV</a
-          >
-        </div>
-        <div class="home-image">
-          <img src="./images/about-me/avata.jpg" alt="Avata Image" />
-        </div>
-      </section>
-      <!-- About Section -->
-      <section class="about" id="about">
-        <div class="about-container">
-          <div class="about-header">
-            <h2>About Me</h2>
-            <p>
-              Get to know more about who I am, what I do, and what inspires me
-            </p>
-          </div>
 
-          <div class="about-content">
-            <div class="about-personal">
-              <div class="about-image-gallery">
-                <div class="main-image">
-                  <img src="" alt="" id="mainImage" />
-                  <div class="image-overlay">
-                    <button class="prev-btn" id="prevBtn">
-                      <i class="bx bx-chevron-left"></i>
-                    </button>
-                    <button class="next-btn" id="nextBtn">
-                      <i class="bx bx-chevron-right"></i>
-                    </button>
-                    <div class="auto-play-toggle">
-                      <button id="autoPlayBtn" class="auto-play-btn">
-                        <i class="bx bx-pause"></i>
-                      </button>
-                    </div>
-                  </div>
-                </div>
-                <div class="gallery-grid">
-                  <!-- Images will be dynamically loaded by JavaScript -->
-                </div>
-                <div class="gallery-indicators">
-                  <div class="indicators">
-                    <!-- Indicators will be dynamically loaded by JavaScript -->
-                  </div>
-                </div>
-              </div>
-
-              <div class="personal-info">
-                <h3>Personal Information</h3>
-                <div class="info-grid">
-                  <div class="info-item">
-                    <span class="info-label">Full Name:</span>
-                    <span class="info-value">Lê Công Hùng</span>
-                  </div>
-                  <div class="info-item">
-                    <span class="info-label">Age:</span>
-                    <span class="info-value" id="age">20 years old</span>
-                  </div>
-                  <div class="info-item">
-                    <span class="info-label">Date of Birth:</span>
-                    <span class="info-value">October 10, 2004</span>
-                  </div>
-                  <div class="info-item">
-                    <span class="info-label">Location:</span>
-                    <span class="info-value"
-                      >Thu Duc, Ho Chi Minh City, Vietnam</span
-                    >
-                  </div>
-                  <div class="info-item">
-                    <span class="info-label">Education:</span>
-                    <span class="info-value"
-                      >Information Technology Student (3rd Year)</span
-                    >
-                  </div>
-                  <div class="info-item">
-                    <span class="info-label">University:</span>
-                    <span class="info-value"
-                      >HCMC University of Technology and Education</span
-                    >
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="about-details">
-              <div class="detail-section">
-                <h3><i class="bx bx-user"></i> Who I Am</h3>
-                <p>
-                  I'm a passionate third-year Information Technology student,
-                  specializing in front-end development. My journey started with
-                  a simple curiosity — “How do websites actually work?” — and
-                  quickly grew into a deep passion for creating responsive,
-                  accessible, and user-friendly interfaces. I love turning
-                  design ideas into smooth, interactive web experiences using
-                  technologies like React, Tailwind CSS, and Next.js. I'm
-                  especially interested in the balance between design and logic
-                  — how layout, performance, and usability work together.
-                  Outside the classroom, I work on personal and collaborative
-                  projects to sharpen my skills and stay current with industry
-                  trends. I’m always learning, experimenting, and refining my
-                  problem-solving abilities. I believe good code is clean,
-                  reusable, and user-focused. My goal is not only to become a
-                  front-end developer, but a creative builder who contributes to
-                  meaningful digital experiences that delight users and make a
-                  difference.
-                </p>
-              </div>
-
-              <div class="detail-section">
-                <h3><i class="bx bx-heart"></i> My Interests</h3>
-                <div class="interests-grid">
-                  <div class="interest-item">
-                    <i class="bx bx-code-alt"></i>
-                    <span>Web Development</span>
-                  </div>
-                  <div class="interest-item">
-                    <i class="bx bx-palette"></i>
-                    <span>UI/UX Design</span>
-                  </div>
-                  <div class="interest-item">
-                    <i class="bx bx-mobile"></i>
-                    <span>Mobile Apps</span>
-                  </div>
-                  <div class="interest-item">
-                    <i class="bx bx-game"></i>
-                    <span>Gaming</span>
-                  </div>
-                  <div class="interest-item">
-                    <i class="bx bx-music"></i>
-                    <span>Music</span>
-                  </div>
-                  <div class="interest-item">
-                    <i class="bx bx-camera"></i>
-                    <span>Photography</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="detail-section">
-                <h3><i class="bx bx-target-lock"></i> Career Goals</h3>
-                <div class="career-goals">
-                  <div class="goal-item">
-                    <div class="goal-icon">
-                      <i class="bx bx-trending-up"></i>
-                    </div>
-                    <div class="goal-content">
-                      <h4>Short-term Goal</h4>
-                      <p>
-                        Master modern front-end frameworks and build impressive
-                        projects to enhance my portfolio
-                      </p>
-                    </div>
-                  </div>
-                  <div class="goal-item">
-                    <div class="goal-icon">
-                      <i class="bx bx-briefcase"></i>
-                    </div>
-                    <div class="goal-content">
-                      <h4>Medium-term Goal</h4>
-                      <p>
-                        Secure a position as a Junior Front-end Developer in a
-                        dynamic tech company
-                      </p>
-                    </div>
-                  </div>
-                  <div class="goal-item">
-                    <div class="goal-icon">
-                      <i class="bx bx-rocket"></i>
-                    </div>
-                    <div class="goal-content">
-                      <h4>Long-term Goal</h4>
-                      <p>
-                        Become a Full-stack Developer and eventually lead
-                        development teams on innovative projects
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Skills Section -->
-      <section class="skills" id="skills">
-        <div class="skills-container">
-          <div class="skills-header">
-            <h2>My Skills</h2>
-            <p>
-              Here are the technologies and tools I work with to bring ideas to
-              life
-            </p>
-          </div>
-
-          <div class="skills-content">
-            <div class="skills-category">
-              <h3><i class="bx bx-code-alt"></i>Frontend Development</h3>
-              <div class="skills-grid">
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-html5"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>HTML5</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="80%"></div>
-                    </div>
-                    <span class="skill-percentage">80%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-css3"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>CSS3</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="70%"></div>
-                    </div>
-                    <span class="skill-percentage">70%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-javascript"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>JavaScript</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="75%"></div>
-                    </div>
-                    <span class="skill-percentage">75%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-react"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>React</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="70%"></div>
-                    </div>
-                    <span class="skill-percentage">70%</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skills-category">
-              <h3><i class="bx bx-server"></i>Backend & Database</h3>
-              <div class="skills-grid">
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-nodejs"></i>
-                  </div>
-
-                  <div class="skill-info">
-                    <h4>Node.js</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="40%"></div>
-                    </div>
-                    <span class="skill-percentage">40%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-java"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>Java Spring Boot</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="40%"></div>
-                    </div>
-                    <span class="skill-percentage">40%</span>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bx-data"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>MySQL</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="65%"></div>
-                    </div>
-                    <span class="skill-percentage">65%</span>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bx-server"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>SQL Server</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="65%"></div>
-                    </div>
-                    <span class="skill-percentage">65%</span>
-                  </div>
-                </div>
-
-                <!-- <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-mongodb"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>MongoDB</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="55%"></div>
-                    </div>
-                    <span class="skill-percentage">55%</span>
-                  </div>
-                </div> -->
-              </div>
-            </div>
-
-            <div class="skills-category">
-              <h3><i class="bx bx-palette"></i>Design & Tools</h3>
-              <div class="skills-grid">
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-figma"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>Figma</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="40%"></div>
-                    </div>
-                    <span class="skill-percentage">40%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bxl-git"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>Git</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="65%"></div>
-                    </div>
-                    <span class="skill-percentage">65%</span>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <div class="skill-icon">
-                    <i class="bx bx-desktop"></i>
-                  </div>
-                  <div class="skill-info">
-                    <h4>Responsive Design</h4>
-                    <div class="skill-bar">
-                      <div class="skill-progress" data-width="55%"></div>
-                    </div>
-                    <span class="skill-percentage">55%</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section class="projects" id="projects">
-        <div class="projects-container">
-          <div class="projects-header">
-            <h2>My Projects</h2>
-            <p>
-              Here are some of the projects I've worked on that showcase my
-              skills and experience
-            </p>
-          </div>
-
-          <div class="projects-content">
-            <div class="projects-grid">
-              <!-- Projects will be dynamically loaded by JavaScript -->
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section class="contact" id="contact">
-        <div class="contact-container">
-          <div class="contact-header">
-            <h2>Get In Touch</h2>
-            <p>
-              Ready to start your next project? Let's work together to create
-              something amazing!
-            </p>
-          </div>
-
-          <div class="contact-content">
-            <div class="contact-info-section">
-              <h3>Contact Information</h3>
-              <div class="contact-info-grid">
-                <div class="contact-card">
-                  <div class="contact-icon">
-                    <i class="bx bx-phone"></i>
-                  </div>
-                  <div class="contact-details">
-                    <h4>Phone</h4>
-                    <p>+84 945 396 133</p>
-                  </div>
-                </div>
-
-                <div class="contact-card">
-                  <div class="contact-icon">
-                    <i class="bx bx-envelope"></i>
-                  </div>
-                  <div class="contact-details">
-                    <h4>Email</h4>
-                    <p>hungcl.dev@gmail.com</p>
-                  </div>
-                </div>
-
-                <div class="contact-card">
-                  <div class="contact-icon">
-                    <i class="bx bx-location-plus"></i>
-                  </div>
-                  <div class="contact-details">
-                    <h4>Location</h4>
-                    <p>Thu Duc, Ho Chi Minh City</p>
-                  </div>
-                </div>
-
-                <div class="contact-card">
-                  <div class="contact-icon">
-                    <i class="bx bx-time"></i>
-                  </div>
-                  <div class="contact-details">
-                    <h4>Response Time</h4>
-                    <p>Within 24 hours</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="contact-social">
-                <h4>Follow Me</h4>
-                <div class="contact-social-links">
-                  <a
-                    href="https://www.facebook.com/HCL2k4/"
-                    target="_blank"
-                    aria-label="Facebook"
-                  >
-                    <i class="bx bxl-facebook"></i>
-                  </a>
-                  <a
-                    href="https://www.instagram.com/hcl2k4/"
-                    target="_blank"
-                    aria-label="Instagram"
-                  >
-                    <i class="bx bxl-instagram"></i>
-                  </a>
-                  <a
-                    href="https://www.tiktok.com/@z1h0on"
-                    target="_blank"
-                    aria-label="Zalo"
-                  >
-                    <i class="bx bxl-tiktok"></i>
-                  </a>
-                  <a
-                    href="https://zalo.me/0945396133"
-                    target="_blank"
-                    aria-label="Zalo"
-                  >
-                    <i class="bx bxs-phone"></i>
-                  </a>
-                  <a
-                    href="https://github.com/hugn2k4"
-                    target="_blank"
-                    aria-label="GitHub"
-                  >
-                    <i class="bx bxl-github"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <div class="contact-form-section">
-              <h3>Send Message</h3>
-              <form class="contact-form">
-                <div class="form-group">
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Your Name"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Your Email"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <input
-                    type="text"
-                    id="subject"
-                    name="subject"
-                    placeholder="Subject"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows="5"
-                    placeholder="Your Message"
-                    required
-                  ></textarea>
-                </div>
-
-                <button type="submit" class="btn-send">
-                  <i class="bx bx-send"></i>
-                  Send Message
-                </button>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Footer Section -->
-      <footer class="footer">
-        <div class="footer-container">
-          <div class="footer-content">
-            <div class="footer-section">
-              <h3>Le Cong Hung</h3>
-              <p>
-                Passionate Front-end Developer creating innovative and
-                user-friendly web solutions.
-              </p>
-              <div class="footer-social">
-                <a href="https://www.facebook.com/HCL2k4/" target="_blank"
-                  ><i class="bx bxl-facebook"></i
-                ></a>
-                <a href="https://www.instagram.com/hcl2k4/" target="_blank"
-                  ><i class="bx bxl-instagram"></i
-                ></a>
-                <a href="https://www.tiktok.com/@z1h0on" target="_blank"
-                  ><i class="bx bxl-tiktok"></i
-                ></a>
-                <a href="https://zalo.me/0945396133" target="_blank"
-                  ><i class="bx bxs-phone"></i
-                ></a>
-                <a href="https://github.com/hugn2k4" target="_blank"
-                  ><i class="bx bxl-github"></i
-                ></a>
-              </div>
-            </div>
-
-            <div class="footer-section">
-              <h4>Quick Links</h4>
-              <ul class="footer-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </div>
-
-            <div class="footer-section">
-              <h4>Contact Info</h4>
-              <div class="contact-info">
-                <div class="contact-item">
-                  <i class="bx bx-location-plus"></i>
-                  <span>Thu Duc, Ho Chi Minh City, Vietnam</span>
-                </div>
-                <div class="contact-item">
-                  <i class="bx bx-phone"></i>
-                  <span>+84 945 396 133</span>
-                </div>
-                <div class="contact-item">
-                  <i class="bx bx-envelope"></i>
-                  <span>hungcl.dev@gmail.com</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="footer-bottom">
-            <p>&copy; 2025 Le Cong Hung. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
-    </div>
-
-    <!-- Image Modal -->
-    <div class="image-modal" id="imageModal">
-      <div class="modal-content">
-        <span class="modal-close" id="modalClose">&times;</span>
-        <img class="modal-image" id="modalImage" src="" alt="" />
-        <div class="modal-nav">
-          <button class="modal-prev" id="modalPrev">
-            <i class="bx bx-chevron-left"></i>
-          </button>
-          <button class="modal-next" id="modalNext">
-            <i class="bx bx-chevron-right"></i>
+        <div class="header-actions">
+          <button class="chip-btn" id="langToggle" aria-label="Switch language">VI</button>
+          <button class="chip-btn" id="themeToggle" aria-label="Toggle theme">
+            <i class="bx bx-moon"></i>
           </button>
         </div>
-        <div class="modal-indicators" id="modalIndicators"></div>
       </div>
-    </div>
+    </header>
+
+    <main id="mainContent">
+      <section class="hero" id="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Front-end Developer Portfolio</p>
+            <h1 data-i18n="hero.title">I build clean interfaces that help products convert and scale.</h1>
+            <p class="hero-desc" data-i18n="hero.desc">
+              I am Le Cong Hung, an IT student focused on React, Next.js, and practical UI engineering. I like solving
+              real user problems with accessible, maintainable, and performant web experiences.
+            </p>
+
+            <ul class="quick-facts">
+              <li><i class="bx bx-map"></i> Thu Duc, Ho Chi Minh City</li>
+              <li>
+                <i class="bx bx-time-five"></i>
+                <span data-i18n="hero.availability">Open for internship / junior role</span>
+              </li>
+              <li><i class="bx bx-envelope"></i> hungcl.dev@gmail.com</li>
+            </ul>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaProjects">View Featured Projects</a>
+              <a class="btn btn-ghost" href="#contact" data-i18n="hero.ctaContact">Contact Me</a>
+              <a
+                class="btn btn-outline"
+                href="./assets/CV_Software_Engineer_Intern_Le_Cong_Hung.pdf"
+                download
+                data-i18n="hero.ctaCv"
+              >
+                Download CV
+              </a>
+            </div>
+
+            <div class="hero-social" aria-label="Social Links">
+              <a href="https://github.com/hugn2k4" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="bx bxl-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/hungcl"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="bx bxl-linkedin-square"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/HCL2k4/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="bx bxl-facebook"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/hcl2k4/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="bx bxl-instagram"></i>
+              </a>
+              <a href="https://zalo.me/0945396133" target="_blank" rel="noopener noreferrer" aria-label="Zalo">
+                <i class="bx bxs-phone"></i>
+              </a>
+            </div>
+          </div>
+
+          <figure class="hero-media reveal">
+            <img src="./images/about-me/avata.jpg" alt="Portrait of Le Cong Hung" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="recruiter" id="recruiter">
+        <div class="shell">
+          <div class="section-head reveal">
+            <h2 data-i18n="snapshot.title">Recruiter Snapshot</h2>
+            <p data-i18n="snapshot.subtitle">Quick highlights to evaluate my fit in under 30 seconds.</p>
+          </div>
+
+          <div class="snapshot-grid">
+            <article class="snapshot-card reveal">
+              <h3 data-i18n="snapshot.roleTitle">Target Role</h3>
+              <p data-i18n="snapshot.roleText">Front-end Intern / Full-stack Intern / Fresher Developer</p>
+            </article>
+
+            <article class="snapshot-card reveal">
+              <h3 data-i18n="snapshot.coreTitle">Core Stack</h3>
+              <p>React, Next.js, TypeScript, Spring Boot, Spring Security, Hibernate, MySQL, Docker, DigitalOcean</p>
+            </article>
+
+            <article class="snapshot-card reveal">
+              <h3 data-i18n="snapshot.impactTitle">Experience</h3>
+              <p data-i18n="snapshot.impactText">
+                2-month internship at CHIPS + team projects with end-to-end product delivery
+              </p>
+            </article>
+
+            <article class="snapshot-card reveal">
+              <h3 data-i18n="snapshot.softTitle">Value I Bring</h3>
+              <p data-i18n="snapshot.softText">
+                Ownership, system thinking, fast iteration, and clear teamwork communication
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="shell">
+          <div class="section-head reveal">
+            <h2 data-i18n="projects.title">Featured Projects</h2>
+            <p data-i18n="projects.subtitle">Selected work with clear role, stack, and impact.</p>
+          </div>
+          <div class="project-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <div class="project-modal" id="projectModal" aria-hidden="true">
+        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+          <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">
+            <i class="bx bx-x"></i>
+          </button>
+          <img id="projectModalImage" src="" alt="" />
+          <div class="project-modal-content">
+            <h3 id="projectModalTitle"></h3>
+            <p id="projectModalRole"></p>
+            <p id="projectModalDescription"></p>
+            <p class="project-detail-line" id="projectModalProblem"></p>
+            <p class="project-detail-line" id="projectModalAction"></p>
+            <div class="pills" id="projectModalTech"></div>
+            <ul class="impact-list" id="projectModalImpact"></ul>
+            <div class="project-links" id="projectModalLinks"></div>
+          </div>
+        </div>
+      </div>
+
+      <section class="experience" id="experience">
+        <div class="shell">
+          <div class="section-head reveal">
+            <h2 data-i18n="experience.title">Experience Timeline</h2>
+            <p data-i18n="experience.subtitle">How I have grown through real projects and collaboration.</p>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <span class="timeline-time">Now</span>
+              <h3 data-i18n="experience.goalTitle">Career Focus</h3>
+              <p data-i18n="experience.goalText">
+                Looking for internship/junior opportunities to contribute and level up quickly.
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-time">Jul 2025 - Sep 2025</span>
+              <h3 data-i18n="experience.internTitle">Software Engineer Intern</h3>
+              <p data-i18n="experience.internText">
+                2-month internship at CHIPS Joint Stock Company (Angular, Python, REST API).
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-time">2024 - 2025</span>
+              <h3 data-i18n="experience.teamTitle">Team Product Projects</h3>
+              <p data-i18n="experience.teamText">
+                Built web and Android products with Firebase, Spring Boot, and collaborative Git workflow.
+              </p>
+            </article>
+            <article class="timeline-item reveal">
+              <span class="timeline-time">2022 - Present</span>
+              <h3 data-i18n="experience.eduTitle">Information Technology Student</h3>
+              <p data-i18n="experience.eduText">HCMC University of Technology and Education</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills" id="skills">
+        <div class="shell">
+          <div class="section-head reveal">
+            <h2 data-i18n="skills.title">Technical Strengths</h2>
+            <p data-i18n="skills.subtitle">What I can contribute from day one.</p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <h3><i class="bx bx-code-alt"></i> Front-end Engineering</h3>
+              <ul>
+                <li>React, Next.js, TypeScript, JavaScript, HTML5, CSS3</li>
+                <li data-i18n="skills.feUi">
+                  Build UI quickly with libraries like Material UI, Ant Design, and shadcn/ui
+                </li>
+                <li data-i18n="skills.fe2">Responsive layouts and reusable components</li>
+                <li data-i18n="skills.fe3">Performance and accessibility basics</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <h3><i class="bx bx-data"></i> Backend Integration</h3>
+              <ul>
+                <li>REST API integration, auth flow, state sync</li>
+                <li>Spring Boot, Spring Security, Hibernate, Firebase, MySQL, SQL Server</li>
+                <li data-i18n="skills.beAuth">Authentication and authorization with JWT and Spring Security</li>
+                <li data-i18n="skills.beOrm">Database modeling and ORM with JPA/Hibernate</li>
+                <li data-i18n="skills.be3">Debugging and data handling in real use-cases</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <h3><i class="bx bx-palette"></i> Product & Collaboration</h3>
+              <ul>
+                <li>Figma handoff, design implementation</li>
+                <li>Git/GitHub teamwork workflow</li>
+                <li data-i18n="skills.teamSystem">
+                  Can analyze requirements and design practical system architecture for product features
+                </li>
+                <li>Docker containerization and deployment on DigitalOcean</li>
+                <li data-i18n="skills.team3">Clear communication and continuous learning mindset</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="shell contact-grid">
+          <div class="contact-copy reveal">
+            <h2 data-i18n="contact.title">Let us build something useful together</h2>
+            <p data-i18n="contact.subtitle">
+              If you are hiring for Front-end Intern or Junior Developer, I would love to discuss how I can contribute.
+            </p>
+            <ul>
+              <li><i class="bx bx-envelope"></i> hungcl.dev@gmail.com</li>
+              <li><i class="bx bx-phone"></i> +84 945 396 133</li>
+              <li>
+                <i class="bx bxl-linkedin-square"></i>
+                <a href="https://www.linkedin.com/in/hungcl" target="_blank" rel="noopener noreferrer"
+                  >linkedin.com/in/hungcl</a
+                >
+              </li>
+              <li><i class="bx bx-map"></i> Thu Duc, Ho Chi Minh City, Vietnam</li>
+            </ul>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <label for="name" data-i18n="contact.name">Your Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              data-i18n-placeholder="contact.namePlaceholder"
+              placeholder="Your Name"
+            />
+
+            <label for="email" data-i18n="contact.email">Your Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              data-i18n-placeholder="contact.emailPlaceholder"
+              placeholder="you@example.com"
+            />
+
+            <label for="subject" data-i18n="contact.subject">Subject</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              required
+              data-i18n-placeholder="contact.subjectPlaceholder"
+              placeholder="Hiring Opportunity"
+            />
+
+            <label for="message" data-i18n="contact.message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              data-i18n-placeholder="contact.messagePlaceholder"
+              placeholder="Hello Hung, we have an opening..."
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-shell">
+        <p>© <span id="year"></span> Le Cong Hung</p>
+        <a href="#top" data-i18n="footer.backToTop">Back to top</a>
+      </div>
+    </footer>
   </body>
 </html>
