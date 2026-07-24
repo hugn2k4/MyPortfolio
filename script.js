@@ -1012,11 +1012,12 @@ function initGsapReveals() {
   // Timeline items
   gsap.from(".timeline-item", {
     scrollTrigger: { trigger: ".timeline", start: "top 80%" },
-    x: 30,
+    y: 28,
     opacity: 0,
     duration: 0.55,
     stagger: 0.12,
     ease: "power3.out",
+    clearProps: "transform",
   });
 
   // Skill cards
