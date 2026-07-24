@@ -1,84 +1,59 @@
-# Le Cong Hung - Portfolio Website
+# Le Cong Hung — Portfolio
 
-A modern, responsive portfolio website showcasing my skills and projects as a Front-end Developer.
+Full-stack developer portfolio with production case studies for **Siupo Platform** and **Siupo Restaurant**.
 
-## 🚀 Features
+Live: https://hugn2k4.github.io/MyPortfolio/
 
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Modern UI/UX**: Clean design with smooth animations and transitions
-- **Interactive Gallery**: Dynamic image gallery with modal view
-- **Projects Showcase**: Display of my development projects with technologies used
-- **Skills Section**: Animated progress bars showing technical proficiency
-- **Contact Form**: Functional contact form for client inquiries
-- **Fast Loading**: Optimized for performance and quick loading times
+## Highlights
 
-## 🛠️ Technologies Used
+- Recruiter snapshot + bilingual EN/VI
+- Featured projects with dedicated case study pages for Siupo products
+- Dark/light theme sync across index and case studies
+- Contact form via Formsubmit (mailto fallback)
+- GSAP ScrollTrigger motion (respects reduced motion)
 
-- **HTML5**: Semantic markup structure
-- **CSS3**: Modern styling with animations and transitions
-- **JavaScript**: Interactive functionality and DOM manipulation
-- **Boxicons**: Icon library for UI elements
-
-## 📁 Project Structure
+## Structure
 
 ```
 MyPortfolio/
-├── index.html          # Main HTML file
-├── style.css           # Stylesheet
-├── script.js           # JavaScript functionality
-├── assets/             # Documents and files
-│   └── CV_LeCongHung_Front-en_Developer.pdf
-├── images/             # Image assets
-│   ├── about-me/       # Personal photos
-│   └── projects/       # Project screenshots
-└── README.md           # Project documentation
+├── index.html
+├── style.css
+├── script.js
+├── projects/
+│   ├── siupo-platform.html
+│   ├── siupo-restaurant.html
+│   ├── case-study.css
+│   └── case-study.js
+├── assets/          # CV PDF
+├── images/
+│   ├── about-me/
+│   └── projects/    # covers + gallery screenshots
+└── icons/
 ```
 
-## 🚀 Quick Start
+## Local preview
 
-1. Clone or download the repository
-2. Open `index.html` in your web browser
-3. Or deploy to any web hosting service
+```bash
+npx serve -l 5173 .
+```
 
-## 🌐 Live Demo
+Open http://localhost:5173
 
-Visit the live website: https://hugn2k4.github.io/MyPortfolio/
+## Case study video
 
-## 📱 Responsive Breakpoints
+Auto-generated demo reels (WebM):
 
-- Desktop: 1200px and above
-- Tablet: 768px - 1199px
-- Mobile: 320px - 767px
+- `images/projects/siupo-platform-demo.webm`
+- `images/projects/siupo-restaurant-demo.webm`
 
-## ⚡ Performance Optimizations
+Re-record:
 
-- Preloaded critical resources
-- Optimized animations for smooth performance
-- Compressed images for faster loading
-- Clean, efficient JavaScript code
-- CSS optimizations for better rendering
+```bash
+npm install playwright
+npx playwright install chromium ffmpeg
+node scripts/record-demos.mjs
+```
 
-## 🔧 Customization
+## Contact form
 
-To customize this portfolio for your own use:
-
-1. Update personal information in `index.html`
-2. Replace images in the `images/` folder
-3. Modify project data in `script.js`
-4. Adjust styling in `style.css`
-5. Update contact information and social media links
-
-## 📞 Contact
-
-- **Email**: hungcl.dev@gmail.com
-- **Phone**: +84 945 396 1333
-- **Location**: Ho Chi Minh City, Vietnam
-- **GitHub**: https://github.com/hugn2k4/
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-⭐ Star this repository if you found it helpful!
+Formsubmit sends to `hungcl.dev@gmail.com`. On first use, confirm the activation email from Formsubmit.

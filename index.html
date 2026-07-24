@@ -5,27 +5,82 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Le Cong Hung - Front-end Developer portfolio. Recruiter-friendly snapshot, featured projects, impact, skills, and contact."
+      content="Le Cong Hung — fresh graduate full-stack developer seeking Fresher roles. School projects: marketplace at siupo.pro.vn and restaurant ordering at siupo.id.vn."
     />
-    <meta property="og:title" content="Le Cong Hung | Front-end Developer" />
+    <meta name="author" content="Le Cong Hung" />
+    <link rel="canonical" href="https://hugn2k4.github.io/MyPortfolio/" />
+    <meta property="og:title" content="Le Cong Hung | Full-stack Developer" />
     <meta
       property="og:description"
-      content="Portfolio with project impact, technical strengths, and quick recruiter summary."
+      content="Fresh graduate looking for Fresher roles. Case studies for Siupo Platform (thesis) and Siupo Restaurant (capstone), plus contact."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="./images/about-me/avata.jpg" />
+    <meta property="og:url" content="https://hugn2k4.github.io/MyPortfolio/" />
+    <meta
+      property="og:image"
+      content="https://hugn2k4.github.io/MyPortfolio/images/projects/project-siupo-platform.jpg"
+    />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Le Cong Hung | Full-stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Fresh graduate full-stack developer. Thesis &amp; capstone web projects. Open for Intern/Fresher roles."
+    />
+    <meta
+      name="twitter:image"
+      content="https://hugn2k4.github.io/MyPortfolio/images/projects/project-siupo-platform.jpg"
+    />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+    <link rel="dns-prefetch" href="https://unpkg.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="preload" href="style.css" as="style" />
-    <link rel="preload" href="script.js" as="script" />
-    <link rel="preload" href="./images/about-me/avata.jpg" as="image" />
+    <link rel="preload" href="./images/about-me/avata.webp" as="image" type="image/webp" />
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
     <link rel="icon" href="icons/icon.ico" type="image/x-icon" />
-    <title>Le Cong Hung | Front-end Developer</title>
+    <title>Le Cong Hung | Full-stack Developer</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Le Cong Hung",
+        "url": "https://hugn2k4.github.io/MyPortfolio/",
+        "email": "hungcl.dev@gmail.com",
+        "jobTitle": "Full-stack Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Thu Duc",
+          "addressRegion": "Ho Chi Minh City",
+          "addressCountry": "VN"
+        },
+        "sameAs": [
+          "https://github.com/hugn2k4",
+          "https://www.linkedin.com/in/hungcl"
+        ],
+        "knowsAbout": ["React", "Next.js", "Spring Boot", "TypeScript", "MySQL", "Docker"]
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("portfolio-theme") || "system";
+          var dark =
+            t === "dark" || (t === "system" && matchMedia("(prefers-color-scheme: dark)").matches);
+          if (dark) document.documentElement.setAttribute("data-theme", "dark");
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
+    <!-- Soft grain overlay — subtle texture only -->
+    <div class="noise" aria-hidden="true"></div>
+
     <a class="skip-link" href="#mainContent">Skip to content</a>
 
     <header class="site-header" id="top">
@@ -43,7 +98,7 @@
         </button>
 
         <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
-          <a href="#recruiter" data-i18n="nav.recruiter">Recruiter Snapshot</a>
+          <a href="#recruiter" data-i18n="nav.recruiter">Overview</a>
           <a href="#projects" data-i18n="nav.projects">Projects</a>
           <a href="#experience" data-i18n="nav.experience">Experience</a>
           <a href="#skills" data-i18n="nav.skills">Skills</a>
@@ -61,34 +116,47 @@
 
     <main id="mainContent">
       <section class="hero" id="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
         <div class="shell hero-grid">
-          <div class="hero-copy reveal">
-            <p class="eyebrow" data-i18n="hero.eyebrow">Front-end Developer Portfolio</p>
-            <h1 data-i18n="hero.title">I build clean interfaces that help products convert and scale.</h1>
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Full-stack Developer · Fresh graduate</p>
+            <h1 data-i18n="hero.title">I'm Le Cong Hung — a fresh graduate looking for a Fresher role.</h1>
             <p class="hero-desc" data-i18n="hero.desc">
-              I am Le Cong Hung, an IT student focused on React, Next.js, and practical UI engineering. I like solving
-              real user problems with accessible, maintainable, and performant web experiences.
+              I build end-to-end web apps through school projects you can open: a solo marketplace at siupo.pro.vn and a
+              team ordering &amp; booking app at siupo.id.vn.
             </p>
 
             <ul class="quick-facts">
-              <li><i class="bx bx-map"></i> Thu Duc, Ho Chi Minh City</li>
+              <li><i class="bx bx-map"></i> Thu Duc, HCMC</li>
               <li>
                 <i class="bx bx-time-five"></i>
-                <span data-i18n="hero.availability">Open for internship / junior role</span>
+                <span data-i18n="hero.availability">Open to Front-end / Full-stack Intern or Fresher roles</span>
               </li>
-              <li><i class="bx bx-envelope"></i> hungcl.dev@gmail.com</li>
+              <li>
+                <i class="bx bx-envelope"></i>
+                <a href="mailto:hungcl.dev@gmail.com">hungcl.dev@gmail.com</a>
+              </li>
             </ul>
+
+            <div class="hero-products" aria-label="Featured projects">
+              <a class="hero-product-chip" href="./projects/siupo-platform.html">
+                <i class="bx bx-store"></i> siupo.pro.vn
+              </a>
+              <a class="hero-product-chip" href="./projects/siupo-restaurant.html">
+                <i class="bx bx-restaurant"></i> siupo.id.vn
+              </a>
+            </div>
 
             <div class="hero-actions">
               <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaProjects">View Featured Projects</a>
               <a class="btn btn-ghost" href="#contact" data-i18n="hero.ctaContact">Contact Me</a>
               <a
-                class="btn btn-outline"
-                href="./assets/CV_Software_Engineer_Intern_Le_Cong_Hung.pdf"
-                download
+                class="btn btn-outline hero-cv-btn"
+                href="./assets/CV_SoftwareEngineer_LeCongHung.pdf"
+                data-cv-open
                 data-i18n="hero.ctaCv"
               >
-                Download CV
+                View CV
               </a>
             </div>
 
@@ -126,38 +194,51 @@
             </div>
           </div>
 
-          <figure class="hero-media reveal">
-            <img src="./images/about-me/avata.jpg" alt="Portrait of Le Cong Hung" />
+          <figure class="hero-media">
+            <div class="hero-media-frame">
+              <picture>
+                <source srcset="./images/about-me/avata.webp" type="image/webp" />
+                <img
+                  src="./images/about-me/avata.jpg"
+                  alt="Portrait of Le Cong Hung"
+                  width="480"
+                  height="600"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </picture>
+            </div>
           </figure>
         </div>
       </section>
 
       <section class="recruiter" id="recruiter">
         <div class="shell">
-          <div class="section-head reveal">
+          <div class="section-head">
             <h2 data-i18n="snapshot.title">Recruiter Snapshot</h2>
             <p data-i18n="snapshot.subtitle">Quick highlights to evaluate my fit in under 30 seconds.</p>
           </div>
 
+          <!-- Equal 2×2 snapshot — faster to scan -->
           <div class="snapshot-grid">
-            <article class="snapshot-card reveal">
+            <article class="snapshot-card">
               <h3 data-i18n="snapshot.roleTitle">Target Role</h3>
               <p data-i18n="snapshot.roleText">Front-end Intern / Full-stack Intern / Fresher Developer</p>
             </article>
 
-            <article class="snapshot-card reveal">
+            <article class="snapshot-card">
               <h3 data-i18n="snapshot.coreTitle">Core Stack</h3>
-              <p>React, Next.js, TypeScript, Spring Boot, Spring Security, Hibernate, MySQL, Docker, DigitalOcean</p>
+              <p>React, Next.js, TypeScript, Spring Boot, MySQL, Redis, Docker</p>
             </article>
 
-            <article class="snapshot-card reveal">
+            <article class="snapshot-card snapshot-card--accent">
               <h3 data-i18n="snapshot.impactTitle">Experience</h3>
               <p data-i18n="snapshot.impactText">
-                2-month internship at CHIPS + team projects with end-to-end product delivery
+                Graduation thesis marketplace (siupo.pro.vn) + team capstone restaurant app (siupo.id.vn)
               </p>
             </article>
 
-            <article class="snapshot-card reveal">
+            <article class="snapshot-card">
               <h3 data-i18n="snapshot.softTitle">Value I Bring</h3>
               <p data-i18n="snapshot.softText">
                 Ownership, system thinking, fast iteration, and clear teamwork communication
@@ -167,65 +248,48 @@
         </div>
       </section>
 
+      <!-- Featured Projects — Siupo opens dedicated case studies; others open a modal -->
       <section class="projects" id="projects">
         <div class="shell">
-          <div class="section-head reveal">
+          <div class="section-head">
             <h2 data-i18n="projects.title">Featured Projects</h2>
-            <p data-i18n="projects.subtitle">Selected work with clear role, stack, and impact.</p>
+            <p data-i18n="projects.subtitle">Siupo projects open full case studies. Other work opens a quick modal.</p>
           </div>
-          <div class="project-grid" id="projectsGrid"></div>
+          <div class="projects-grid" id="projectsTrack"></div>
         </div>
       </section>
 
-      <div class="project-modal" id="projectModal" aria-hidden="true">
-        <div class="project-modal-panel" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
-          <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">
-            <i class="bx bx-x"></i>
-          </button>
-          <img id="projectModalImage" src="" alt="" />
-          <div class="project-modal-content">
-            <h3 id="projectModalTitle"></h3>
-            <p id="projectModalRole"></p>
-            <p id="projectModalDescription"></p>
-            <p class="project-detail-line" id="projectModalProblem"></p>
-            <p class="project-detail-line" id="projectModalAction"></p>
-            <div class="pills" id="projectModalTech"></div>
-            <ul class="impact-list" id="projectModalImpact"></ul>
-            <div class="project-links" id="projectModalLinks"></div>
-          </div>
-        </div>
-      </div>
-
       <section class="experience" id="experience">
-        <div class="shell">
-          <div class="section-head reveal">
+        <div class="shell experience-layout">
+          <div class="section-head experience-sticky">
             <h2 data-i18n="experience.title">Experience Timeline</h2>
             <p data-i18n="experience.subtitle">How I have grown through real projects and collaboration.</p>
           </div>
 
           <div class="timeline">
-            <article class="timeline-item reveal">
+            <article class="timeline-item">
               <span class="timeline-time">Now</span>
               <h3 data-i18n="experience.goalTitle">Career Focus</h3>
               <p data-i18n="experience.goalText">
                 Looking for internship/junior opportunities to contribute and level up quickly.
               </p>
             </article>
-            <article class="timeline-item reveal">
+            <article class="timeline-item">
               <span class="timeline-time">Jul 2025 - Sep 2025</span>
               <h3 data-i18n="experience.internTitle">Software Engineer Intern</h3>
               <p data-i18n="experience.internText">
                 2-month internship at CHIPS Joint Stock Company (Angular, Python, REST API).
               </p>
             </article>
-            <article class="timeline-item reveal">
+            <article class="timeline-item">
               <span class="timeline-time">2024 - 2025</span>
               <h3 data-i18n="experience.teamTitle">Team Product Projects</h3>
               <p data-i18n="experience.teamText">
-                Built web and Android products with Firebase, Spring Boot, and collaborative Git workflow.
+                Built Siupo Platform thesis (siupo.pro.vn) solo and led the Siupo Restaurant capstone (siupo.id.vn) with
+                Spring Boot + React/Next.js.
               </p>
             </article>
-            <article class="timeline-item reveal">
+            <article class="timeline-item">
               <span class="timeline-time">2022 - Present</span>
               <h3 data-i18n="experience.eduTitle">Information Technology Student</h3>
               <p data-i18n="experience.eduText">HCMC University of Technology and Education</p>
@@ -236,13 +300,13 @@
 
       <section class="skills" id="skills">
         <div class="shell">
-          <div class="section-head reveal">
+          <div class="section-head">
             <h2 data-i18n="skills.title">Technical Strengths</h2>
             <p data-i18n="skills.subtitle">What I can contribute from day one.</p>
           </div>
 
           <div class="skills-grid">
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3><i class="bx bx-code-alt"></i> Front-end Engineering</h3>
               <ul>
                 <li>React, Next.js, TypeScript, JavaScript, HTML5, CSS3</li>
@@ -254,7 +318,7 @@
               </ul>
             </article>
 
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3><i class="bx bx-data"></i> Backend Integration</h3>
               <ul>
                 <li>REST API integration, auth flow, state sync</li>
@@ -265,7 +329,7 @@
               </ul>
             </article>
 
-            <article class="skill-card reveal">
+            <article class="skill-card">
               <h3><i class="bx bx-palette"></i> Product & Collaboration</h3>
               <ul>
                 <li>Figma handoff, design implementation</li>
@@ -283,13 +347,17 @@
 
       <section class="contact" id="contact">
         <div class="shell contact-grid">
-          <div class="contact-copy reveal">
+          <div class="contact-copy">
             <h2 data-i18n="contact.title">Let us build something useful together</h2>
             <p data-i18n="contact.subtitle">
-              If you are hiring for Front-end Intern or Junior Developer, I would love to discuss how I can contribute.
+              If you are hiring for Front-end Intern, Full-stack Intern, or Fresher Developer, I would love to discuss how
+              I can contribute.
             </p>
             <ul>
-              <li><i class="bx bx-envelope"></i> hungcl.dev@gmail.com</li>
+              <li>
+                <i class="bx bx-envelope"></i>
+                <a href="mailto:hungcl.dev@gmail.com">hungcl.dev@gmail.com</a>
+              </li>
               <li><i class="bx bx-phone"></i> +84 945 396 133</li>
               <li>
                 <i class="bx bxl-linkedin-square"></i>
@@ -298,10 +366,22 @@
                 >
               </li>
               <li><i class="bx bx-map"></i> Thu Duc, Ho Chi Minh City, Vietnam</li>
+              <li>
+                <i class="bx bx-file"></i>
+                <a href="./assets/CV_SoftwareEngineer_LeCongHung.pdf" data-cv-open data-i18n="hero.ctaCv">View CV</a>
+              </li>
             </ul>
           </div>
 
-          <form class="contact-form reveal" id="contactForm">
+          <form class="contact-form" id="contactForm">
+            <input
+              type="text"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              class="hp-field"
+              aria-hidden="true"
+            />
             <label for="name" data-i18n="contact.name">Your Name</label>
             <input
               type="text"
@@ -355,5 +435,95 @@
         <a href="#top" data-i18n="footer.backToTop">Back to top</a>
       </div>
     </footer>
+
+    <!-- Case-study modal -->
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+      <div
+        class="project-modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="projectModalTitle"
+        tabindex="-1"
+      >
+        <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">
+          <i class="bx bx-x"></i>
+        </button>
+        <div class="project-modal-media">
+          <img id="projectModalImage" src="" alt="" />
+        </div>
+        <div class="project-modal-content">
+          <div class="project-modal-top">
+            <div>
+              <p class="project-modal-kicker" id="projectModalRole"></p>
+              <h3 id="projectModalTitle"></h3>
+            </div>
+            <div class="project-links project-links--top" id="projectModalLinksTop"></div>
+          </div>
+          <p id="projectModalDescription"></p>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <h4 data-i18n="project.labels.problem">Problem</h4>
+              <p id="projectModalProblem"></p>
+            </div>
+            <div class="case-block">
+              <h4 data-i18n="project.labels.action">Action</h4>
+              <p id="projectModalAction"></p>
+            </div>
+          </div>
+
+          <div class="modal-metrics" id="projectModalMetrics"></div>
+
+          <h4 class="modal-section-label" data-i18n="project.labels.impact">Impact</h4>
+          <ul class="impact-list" id="projectModalImpact"></ul>
+
+          <div class="pills" id="projectModalTech"></div>
+          <div class="project-links" id="projectModalLinks"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CV viewer popup -->
+    <div class="cv-modal" id="cvModal" aria-hidden="true">
+      <div
+        class="cv-modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cvModalTitle"
+        tabindex="-1"
+      >
+        <div class="cv-modal-bar">
+          <h3 id="cvModalTitle" data-i18n="cv.modalTitle">CV — Le Cong Hung</h3>
+          <div class="cv-modal-actions">
+            <a
+              class="btn btn-ghost cv-modal-download"
+              href="./assets/CV_SoftwareEngineer_LeCongHung.pdf"
+              download="CV_Le_Cong_Hung.pdf"
+              data-i18n="hero.ctaCvDownload"
+              >Download PDF</a
+            >
+            <button type="button" class="cv-modal-close" id="cvModalClose" aria-label="Close CV viewer">
+              <i class="bx bx-x"></i>
+            </button>
+          </div>
+        </div>
+        <div class="cv-modal-frame">
+          <iframe
+            id="cvFrame"
+            title="CV PDF preview"
+            src=""
+            loading="lazy"
+          ></iframe>
+          <p class="cv-modal-fallback" data-i18n="cv.fallback">
+            If the preview does not load, use Download PDF.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Motion: GSAP ScrollTrigger for section reveals -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js" defer></script>
   </body>
 </html>
